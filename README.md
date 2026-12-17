@@ -24,7 +24,7 @@ No Node.js, npm, bundlers, or server-side dependencies are required.
 ├── blog.html             # 3 Tech/SaaS/GEO briefings with interactive category filter
 ├── blog-post.html        # Reusable article template (marked with sample text)
 ├── write-for-us.html     # Contributor guidelines and validated mailto pitch form with fallback
-├── contact.html          # Direct email (hakim@elevatepr.co) with copy button, LinkedIn placeholder, short contact form
+├── contact.html          # Direct email (hakim@elevatepr.co) with copy button, LinkedIn profile link, short contact form
 ├── privacy.html          # Simple placeholder privacy policy
 ├── README.md             # Project documentation
 └── assets/
@@ -53,6 +53,5 @@ No Node.js, npm, bundlers, or server-side dependencies are required.
 
 ## Before Publishing Checklist
 
-1. **LinkedIn URL (`TODO`):** Search for `TODO-hakim-ali` across all `.html` files and replace the placeholder URL with the official LinkedIn profile URL.
-2. **Privacy Policy (`privacy.html`):** Review and customize the placeholder policy to match your hosting and legal requirements.
-3. **Blog Articles (`blog-post.html`):** Duplicate `blog-post.html` and replace the sample text when publishing full articles.
+1. **Privacy Policy (`privacy.html`):** Review and customize the placeholder policy to match your hosting and legal requirements.
+2. **Blog Articles (`blog-post.html`):** Duplicate `blog-post.html` and replace the sample text when publishing full articles.
